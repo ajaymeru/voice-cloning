@@ -30,6 +30,12 @@ Local zero-shot voice cloning and Telugu text-to-speech (TTS) generation using [
 
 2. **Create and activate a virtual environment:**
 
+   On Windows (CMD):
+   ```cmd
+   python -m venv venv
+   venv\Scripts\activate
+   ```
+
    On Windows (PowerShell):
    ```powershell
    python -m venv venv
@@ -74,6 +80,16 @@ python generate.py
 ```
 
 The synthesized audio is saved to `outputs/generated.wav` at a `24000` Hz sample rate.
+
+### Quick Run (Windows CMD)
+
+Whenever you open a new Command Prompt (CMD), copy and paste these three commands (update the folder path if your project is in a different location):
+
+```cmd
+cd /d C:\Users\ajaym\Documents\Videos\IndicF5Project
+venv\Scripts\activate
+python generate.py
+```
 
 ## Notes
 

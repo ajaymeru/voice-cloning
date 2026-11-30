@@ -97,16 +97,6 @@ python generate.py
 
 The synthesized audio is saved to `outputs/generated.wav` at a `24000` Hz sample rate.
 
-### Quick Run (Windows CMD)
-
-Whenever you open a new Command Prompt (CMD), copy and paste these three commands (update the folder path if your project is in a different location):
-
-```cmd
-cd /d C:\Users\ajaym\Documents\Videos\IndicF5Project
-venv\Scripts\activate
-python generate.py
-```
-
 ## Notes
 
 - **TorchAudio Workaround:** `generate.py` overrides `torchaudio.load` with a `soundfile`-based loader (`load_audio`) to avoid TorchCodec dependency errors in newer `torchaudio` versions.

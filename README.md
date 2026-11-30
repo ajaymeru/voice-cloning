@@ -17,7 +17,9 @@ Local zero-shot voice cloning and Telugu text-to-speech (TTS) generation using [
 ## Prerequisites
 
 - Python 3.11+ (tested with Python 3.11.9)
-- Internet access on the first run to download `ai4bharat/IndicF5` from Hugging Face (make sure you have accepted the model terms/access on Hugging Face and logged in via `huggingface-cli login` if required)
+- Git installed (for cloning/pushing to GitHub; sign in via Git Credential Manager or a GitHub Personal Access Token if pushing changes)
+- A [Hugging Face](https://huggingface.co/) account with access granted to [`ai4bharat/IndicF5`](https://huggingface.co/ai4bharat/IndicF5)
+- Internet access on the first run to download the model weights
 
 ## Setup
 
@@ -53,6 +55,20 @@ Local zero-shot voice cloning and Telugu text-to-speech (TTS) generation using [
    ```bash
    pip install torch torchaudio transformers soundfile numpy accelerate vocos f5-tts
    ```
+
+4. **Sign in to Hugging Face and add your access token (required before first run):**
+
+   - Open [`ai4bharat/IndicF5`](https://huggingface.co/ai4bharat/IndicF5), sign in to your Hugging Face account, and accept/request access to the model.
+   - Go to [Hugging Face Access Tokens](https://huggingface.co/settings/tokens) and generate a **Read** token.
+   - With your virtual environment activated, log in from the terminal and paste your token when prompted:
+
+     ```bash
+     huggingface-cli login
+     ```
+
+     *(Alternatively, set `HF_TOKEN` in your terminal session: `set HF_TOKEN=your_token_here` in CMD or `$env:HF_TOKEN="your_token_here"` in PowerShell.)*
+
+   > **Security note:** Never paste or commit Hugging Face or GitHub tokens directly into code or files pushed to GitHub.
 
 ## Usage
 

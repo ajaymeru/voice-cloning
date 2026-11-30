@@ -1,11 +1,14 @@
 # Voice Cloning (IndicF5)
 
-Local zero-shot voice cloning and Telugu text-to-speech (TTS) generation using [`ai4bharat/IndicF5`](https://huggingface.co/ai4bharat/IndicF5).
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ajaymeru/voice-cloning/blob/main/IndicF5_Colab.ipynb)
+
+Zero-shot voice cloning and Telugu text-to-speech (TTS) generation using [`ai4bharat/IndicF5`](https://huggingface.co/ai4bharat/IndicF5).
 
 ## Project Structure
 
 ```text
 .
+├── IndicF5_Colab.ipynb  # Ready-to-run Google Colab notebook (recommended for GPU)
 ├── generate.py          # Generates cloned speech from a reference audio prompt and text
 ├── test_model.py        # Verifies that ai4bharat/IndicF5 downloads and loads properly
 ├── prompts/
@@ -13,6 +16,17 @@ Local zero-shot voice cloning and Telugu text-to-speech (TTS) generation using [
 └── outputs/
     └── generated.wav    # Generated output audio (24 kHz WAV)
 ```
+
+## Run on Google Colab (Recommended)
+
+If running locally on CPU is slow or heats up your system, run the project on a free Colab GPU instead:
+
+1. Click **[Open In Colab](https://colab.research.google.com/github/ajaymeru/voice-cloning/blob/main/IndicF5_Colab.ipynb)** to open `IndicF5_Colab.ipynb`.
+2. In Colab, go to **Runtime → Change runtime type** and select **T4 GPU**.
+3. Run the cells in order:
+   - Clone the repository and install dependencies
+   - Sign in to Hugging Face (either save `HF_TOKEN` in Colab **Secrets** or paste your token when prompted)
+   - Run `generate.py` (or customize `ref_text`, `gen_text`, and upload your own `.wav` voice) and play/download the generated `.wav` file
 
 ## Prerequisites
 

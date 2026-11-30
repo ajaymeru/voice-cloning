@@ -28,12 +28,13 @@ print("TorchAudio workaround applied successfully!")
 
 os.makedirs("outputs", exist_ok=True)
 
-print("Loading IndicF5 model...")
+device = "cuda" if torch.cuda.is_available() else "cpu"
+print(f"Loading IndicF5 model on {device}...")
 
 model = AutoModel.from_pretrained(
     "ai4bharat/IndicF5",
     trust_remote_code=True
-)
+).to(device)
 
 print("Model loaded successfully!")
 
